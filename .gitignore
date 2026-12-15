@@ -20,4 +20,7 @@ venv/
 *.egg-info/
 build/
 dist/
+
+# Node and local files
+node_modules/
 .DS_Store
