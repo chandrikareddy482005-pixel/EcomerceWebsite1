@@ -449,5 +449,5 @@ Coverage includes:
 - [x] Tests with fake providers (no network/API key)
 - [ ] Screen recording (3–8 minutes) — link here
 - [x] Public GitHub repository — <https://github.com/jayasurya4203/nimbusdesk-support-agent>
-- [ ] Published/deployed link — link here
+- [x] Published/deployed link — <https://nxt-trendz-cart-features-bubt.onrender.com>
 # nimbusdesk-support-agent
